@@ -1,19 +1,22 @@
 ## 1. Why this Wiki?
 
 I will use this page to document the requirements and development process of the project.
-
 I hope this is helpful to you.
-
-Requirement Sheet
-Johannes Michael edited this page 1 minute ago · 1 revision
 
 
 ## 2. Requirements
 
 ### 2.1. Target System
 
-This project is a C++ project created with Visual Studio 2022 Community.
-I use the default VS 2022 setup targeting an x64 architecture.
+This project is a C++ project created with the following setup:
+
+
+**IDE:** Visual Studio 2022 Community
+
+**Compiler:** MSVC 17
+
+**Target System:** x64
+
 
 ### 2.2. Features
 
