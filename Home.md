@@ -29,8 +29,17 @@ Additional Features may be:
 1. Load multiple models with their respective textures
 2. Including a light source
 
-## 3. External Packages
+## 3. Packages
 
-- [ImGUI](https://github.com/ocornut/imgui)
+### 3.1. Additional Includes
+- [ImGUI 1.8.7](https://github.com/ocornut/imgui)
+
+### 3.2. External Packages
+- [GLFW 3.3.6](https://github.com/glfw/glfw/releases)
+- [Glad](https://glad.dav1d.de/)
+
+### 3.3. Libs
+- glfw3.lib (from GLFW source)
+- opengl32.lib (included in Windows OS)
 
 This is it for now.
