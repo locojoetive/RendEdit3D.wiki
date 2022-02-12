@@ -29,4 +29,8 @@ Additional Features may be:
 1. Load multiple models with their respective textures
 2. Including a light source
 
+## 3. External Packages
+
+- [ImGUI](https://github.com/ocornut/imgui)
+
 This is it for now.
